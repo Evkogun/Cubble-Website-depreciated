@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #e0f2f1;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #00796b;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+.container {
+  display: flex;
+  max-width: 900px;
+  width: 95%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  background: #fff;
+}
+
+/* ===========================
+   LEFT SECTION (FORMS)
+=========================== */
+form {
+  display: none;
+}
+form.active {
+  display: flex;
+  flex-direction: column;
+}
+
+.left {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+}
+
+.left img.logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.left h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+/* Social Login */
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.btn-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-social i {
+  font-size: 16px;
+}
+
+.btn-social.facebook {
+  background: #3b5998;
+  color: #fff;
+}
+
+.btn-social.google {
+  background: #db4437;
+  color: #fff;
+}
+
+.btn-social:hover {
+  transform: translateY(-2px);
+}
+
+/* Input Fields */
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.input-group,
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #00796b;
+  box-shadow: 0 0 0 2px rgba(0, 121, 107, 0.2);
+}
+
+/*for accessibility*/
+input:focus-visible {
+  outline: 2px solid #00796b;
+}
+
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link-secondary {
+  color: #666;
+  font-size: 13px;
+}
+
+.link-secondary:hover {
+  color: red;
+}
+
+/* Primary Button */
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn-primary {
+  background: #00796b;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: #00695c;
+}
+
+.btn:focus {
+  outline: 2px solid #004d40;
+  outline-offset: 2px;
+}
+
+/* Switch text */
+.switch-text {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch-text .link-primary {
+  color: #00796b;
+  font-weight: 600;
+}
+
+.switch-text .link-primary:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   RIGHT SECTION (WELCOME)
+=========================== */
+.right {
+  flex: 1;
+  background: #b2dfdb;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #004d40;
+}
+
+.right h3 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.right p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.right img.brand-logo {
+  width: 120px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .social-login {
+    flex-direction: column;
+  }
+}
+
+
+/* ===========================
+   ACCESSIBILITY
+=========================== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}

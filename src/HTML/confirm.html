@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Email Confirmation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Quicksand', 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #e0f2f1;
+      color: #333;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.2s ease;
+    }
+    a:hover {
+      color: #00796b;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      max-width: 600px;
+      width: 95%;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      background: #fff;
+      padding: 40px 30px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    p {
+      font-size: 15px;
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    #successContainer {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="confirmContainer">
+    <h2>Confirming Your Account...</h2>
+    <p>Please wait while we verify your email.</p>
+  </div>
+
+  <div class="container" id="successContainer">
+    <h2>Email Confirmed!</h2>
+    <p>Your account has been successfully activated. You can now log in.</p>
+    <a href="login-register.html" class="btn btn-primary">Return to Login</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bcryptjs@2.4.3/dist/bcrypt.min.js"></script>
+  <script src="../js/confirm.js"></script>
+</body>
+</html>

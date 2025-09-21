@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Register</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="../css/login-register.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="left">
+      <img src="../img/LogoCubble.png" alt="Cubble Logo" class="logo">
+
+      <form id="loginForm" aria-labelledby="loginTitle" class="active">
+        <h2 id="loginTitle">Login to your account</h2>
+
+        <div class="social-login">
+          <button type="button" class="btn-social facebook" aria-label="Login with Facebook">
+            <i class="fab fa-facebook-f"></i> Continue with Facebook
+          </button>
+          <button type="button" class="btn-social google" aria-label="Login with Google">
+            <i class="fab fa-google"></i> Continue with Google
+          </button>
+        </div>
+
+        <fieldset>
+          <legend class="sr-only">Login Details</legend>
+
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="Enter your email" required>
+
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="Enter your password" required>
+        </fieldset>
+
+        <div class="options">
+          <label for="showPassword">
+            <input type="checkbox" id="showPassword"> Show Password
+          </label>
+          <a href="#" class="link-secondary">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Login</button>
+
+        <p class="switch-text">
+          Don't have an account? <a href="#" id="showRegister" class="link-primary">Register here</a>
+        </p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" aria-labelledby="registerTitle">
+        <h2 id="registerTitle">Create a new account</h2>
+
+        <fieldset>
+          <legend class="sr-only">Register Details</legend>
+
+          <label for="registerEmail">Email</label>
+          <input id="registerEmail" type="email" placeholder="Enter your email" required>
+
+          <label for="registerPassword">Password</label>
+          <input id="registerPassword" type="password" placeholder="Enter your password" required>
+
+          <label for="registerConfirmPassword">Confirm Password</label>
+          <input id="registerConfirmPassword" type="password" placeholder="Confirm your password" required>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Register</button>
+
+        <p class="switch-text">
+          Already have an account? <a href="#" id="showLogin" class="link-primary">Login here</a>
+        </p>
+      </form>
+    </section>
+
+    <aside class="right">
+      <h3>WELCOME BACK!</h3>
+      <p>Find love through real connections.</p>
+      <img src="../img/Logo.png" alt="Cubble Brand Logo" class="brand-logo">
+    </aside>
+
+  </main>
+
+  <!-- Supabase JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bcryptjs@2.4.3/dist/bcrypt.min.js"></script>
+  <script src="../js/login-register.js"></script>
+
+
+
+</body>
+</html>
